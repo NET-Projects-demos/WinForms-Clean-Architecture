@@ -1,0 +1,11 @@
+﻿namespace Models
+{
+    public class ConceptModel
+    {
+        public int Id { get; set; }
+        public int IdBeer { get; set; }
+        public int IdSale { get; set; }
+        public decimal UnitePrice { get; set; }
+        public int Quantity { get; set; }
+    }
+}

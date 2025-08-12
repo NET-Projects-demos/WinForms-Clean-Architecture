@@ -1,0 +1,6 @@
+{
+  "connectionStrings": {
+    "DB": "Server=(localdb)\\MSSQLLocalDB;Database=MySystem;Trusted_Connection=True;TrustServerCertificate=True;MultipleActiveResultSets=true;"
+    //"DB": "Server=.;Database=MySystem; Trusted_Connection=True; MultipleActiveResultSets=true;TrustServerCertificate=True"
+  }
+}
